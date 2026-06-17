@@ -1,0 +1,90 @@
+.nav {
+  width: min(100%, 108rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 6.5vh, 4rem) clamp(4rem, 7vw, 7.5rem) 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menuIcon,
+.mobileBookLink {
+  display: none;
+}
+
+.logo {
+  width: 5rem;
+  height: 4.57rem;
+  flex-shrink: 0;
+  fill: white;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 4vw, 4rem);
+}
+
+.navList a:link,
+.navList a:visited {
+  color: #ededed;
+  text-decoration: none;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.01375rem;
+}
+
+.navList a:hover,
+.navList a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.35rem;
+  outline: none;
+}
+
+@media (max-width: 1200px) {
+  .nav {
+    padding-inline: 3rem;
+  }
+
+  .navList {
+    gap: 2.5rem;
+  }
+
+  .navList a:link,
+  .navList a:visited {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav {
+    padding: 3rem 2rem;
+  }
+
+  .logo {
+    width: 3.75rem;
+    height: 3.43rem;
+  }
+
+  .navList {
+    display: none;
+  }
+
+  .mobileBookLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 4.5rem;
+    min-height: 2.75rem;
+    padding: 0.6rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 999px;
+    color: #fff;
+    font-family: var(--font-ui);
+    font-weight: 600;
+    text-decoration: none;
+  }
+}

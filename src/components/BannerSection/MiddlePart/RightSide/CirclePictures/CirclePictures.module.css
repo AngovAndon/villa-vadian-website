@@ -1,0 +1,58 @@
+.reviewsComponent {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 5.5rem;
+}
+
+.reviewerButton {
+  width: 4.73438rem;
+  height: 4.73438rem;
+  flex: 0 0 4.73438rem;
+  padding: 0;
+  border: 3px solid rgba(255, 255, 255, 0.88);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.reviewerButton:not(:first-child) {
+  margin-left: -1.3rem;
+}
+
+.reviewerButton:hover,
+.reviewerButton:focus-visible {
+  transform: translateY(-0.35rem);
+  border-color: #fff;
+  outline: none;
+}
+
+.reviewerButton.active {
+  transform: translateY(-0.75rem) scale(1.06);
+  border-color: #fff;
+  box-shadow: 0 0.55rem 1.4rem rgba(0, 0, 0, 0.38);
+}
+
+.topReviewer {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 480px) {
+  .reviewsComponent {
+    justify-content: center;
+  }
+
+  .reviewerButton {
+    width: 4rem;
+    height: 4rem;
+    flex-basis: 4rem;
+  }
+}

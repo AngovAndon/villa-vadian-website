@@ -1,0 +1,117 @@
+.reviewCard {
+  width: min(31rem, 100%);
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) 3rem;
+  align-items: center;
+}
+
+.navigationButton {
+  width: 2.5rem;
+  height: 3.5rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.88;
+  text-shadow: 0 0.15rem 0.55rem rgba(0, 0, 0, 0.45);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.navigationButton:hover,
+.navigationButton:focus-visible {
+  opacity: 1;
+  transform: scale(1.08);
+  outline: none;
+}
+
+.reviewCardContent {
+  height: 18.75rem;
+  padding: 1.25rem 2rem 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 0.75rem;
+  background: linear-gradient(109deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.08));
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(1.2rem);
+  -webkit-backdrop-filter: blur(1.2rem);
+  display: flex;
+  flex-direction: column;
+}
+
+.platformLogo {
+  width: 3.15rem;
+  height: 3.15rem;
+  margin-left: auto;
+  color: rgba(255, 255, 255, 0.95);
+  filter: drop-shadow(0 0.15rem 0.35rem rgba(0, 0, 0, 0.12));
+}
+
+.score {
+  margin-top: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.stars {
+  color: #ffe36a;
+  letter-spacing: 0.08rem;
+}
+
+.text {
+  margin-top: 1.15rem;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  flex: 1;
+}
+
+.reviewFooter {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.name {
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.03rem;
+}
+
+.date {
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+@media (max-width: 480px) {
+  .reviewCard {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .navigationButton {
+    display: none;
+  }
+
+  .reviewCardContent {
+    min-height: 18rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+}

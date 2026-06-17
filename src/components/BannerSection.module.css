@@ -1,0 +1,18 @@
+.fullBanner {
+  height: 100svh;
+  min-height: 52rem;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background-image: url("/HeroSectionImage.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .fullBanner {
+    min-height: 100svh;
+    background-image: url("/BannerImageMobile.png");
+  }
+}

@@ -1,0 +1,49 @@
+.bottomParagraph {
+  width: min(100%, 108rem);
+  margin: 0 auto;
+  padding: 0 clamp(4rem, 7vw, 7.5rem) clamp(2.75rem, 5vh, 4rem);
+}
+
+.stars {
+  display: none;
+}
+
+.thePItself {
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.01688rem;
+}
+
+@media (max-width: 1200px) {
+  .bottomParagraph {
+    padding-inline: 3rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .bottomParagraph {
+    margin: 0;
+    padding: 0 2rem 2rem;
+  }
+
+  .stars {
+    margin-top: 2.5rem;
+    display: block;
+    color: #fff;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 2.31rem;
+    letter-spacing: 0.055rem;
+  }
+
+  .thePItself {
+    text-align: center;
+    font-size: 0.875rem;
+    letter-spacing: 0.01313rem;
+  }
+}

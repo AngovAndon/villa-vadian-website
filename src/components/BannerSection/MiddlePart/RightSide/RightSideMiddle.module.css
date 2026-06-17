@@ -1,0 +1,59 @@
+.rightContent {
+  width: 31rem;
+  min-width: 31rem;
+  padding-top: clamp(9rem, 16vh, 12rem);
+  display: flex;
+  flex-direction: column;
+  color: white;
+  align-items: flex-end;
+}
+
+.reviewSummary {
+  width: 100%;
+  margin-bottom: 1.35rem;
+  padding-right: 3rem;
+}
+
+.stars,
+.numReviews {
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04rem;
+}
+
+.stars span {
+  color: #ffe36a;
+  letter-spacing: 0.08rem;
+}
+
+.numReviews {
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-underline-offset: 0.2rem;
+}
+
+@media (max-width: 1200px) {
+  .rightContent {
+    width: 27rem;
+    min-width: 27rem;
+    padding-top: 8rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .rightContent {
+    width: 24rem;
+    min-width: 24rem;
+    padding-top: 7rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .rightContent {
+    display: none;
+  }
+}

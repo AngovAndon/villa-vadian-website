@@ -1,0 +1,35 @@
+.middlePartContent {
+  width: min(100%, 108rem);
+  min-height: 0;
+  margin: 0 auto;
+  padding: 0 clamp(4rem, 7vw, 7.5rem);
+  display: grid;
+  grid-template-columns: minmax(34rem, 1fr) 31rem;
+  align-items: start;
+  column-gap: clamp(3rem, 5vw, 6rem);
+}
+
+@media (max-width: 1200px) {
+  .middlePartContent {
+    padding-inline: 3rem;
+    grid-template-columns: minmax(0, 1fr) 27rem;
+    column-gap: 2.25rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .middlePartContent {
+    grid-template-columns: minmax(0, 1fr) 24rem;
+    padding-inline: 2rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .middlePartContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0 2rem;
+  }
+}
